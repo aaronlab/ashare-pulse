@@ -1,0 +1,98 @@
+name: Daily A-Share Pulse & Pages Deploy
+
+on:
+  schedule:
+    # Mon-Fri 15:35 Asia/Shanghai (07:35 UTC)
+    - cron: "35 7 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Data mode (auto uses LIVE when HITHINK_FINANCE_API_KEY secret is set, otherwise DEMO)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - demo
+          - live
+      date:
+        description: "Optional trade date (YYYY-MM-DD)"
+        required: false
+        default: ""
+        type: string
+      notify:
+        description: "Dispatch configured webhooks"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-notify:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Generate AShare Pulse artifacts
+        env:
+          HITHINK_FINANCE_API_KEY: ${{ secrets.HITHINK_FINANCE_API_KEY }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
+          DINGTALK_WEBHOOK_SECRET: ${{ secrets.DINGTALK_WEBHOOK_SECRET }}
+          WECOM_WEBHOOK_URL: ${{ secrets.WECOM_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GENERIC_WEBHOOK_URL: ${{ secrets.GENERIC_WEBHOOK_URL }}
+          PULSE_BRAND_NAME: ${{ vars.PULSE_BRAND_NAME || 'A股盘后脉搏 · AShare Pulse' }}
+          PULSE_PUBLIC_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          MODE="${{ github.event.inputs.mode || 'auto' }}"
+          ARGS="--out ./output"
+          if [ "$MODE" = "demo" ] || ([ "$MODE" = "auto" ] && [ -z "$HITHINK_FINANCE_API_KEY" ]); then
+            echo "Running in DEMO mode (configure HITHINK_FINANCE_API_KEY repo secret for live daily data)."
+            ARGS="$ARGS --demo"
+          fi
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            ARGS="$ARGS --date ${{ github.event.inputs.date }}"
+          fi
+          if [ "${{ github.event.inputs.notify }}" != "false" ] && [ -n "$HITHINK_FINANCE_API_KEY" ]; then
+            ARGS="$ARGS --notify"
+          fi
+          node dist/src/cli.js generate $ARGS
+
+      - name: Upload workflow artifacts (Markdown, Cards, JSON)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ashare-pulse-output
+          path: ./output
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./output
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

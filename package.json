@@ -1,0 +1,51 @@
+{
+  "name": "ashare-pulse",
+  "version": "1.0.0",
+  "description": "BYOK A-share post-market sentiment dashboard, mainline theme radar, social card generator, and webhook digest engine powered by Hithink Financial API.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "ashare-pulse": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\"",
+    "build": "tsc -p tsconfig.json && node -e \"import('node:fs').then(fs => fs.chmodSync('dist/src/cli.js', 0o755))\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "demo": "npm run build && node dist/src/cli.js generate --demo --out ./output",
+    "serve:demo": "npm run build && node dist/src/cli.js serve --demo --port 4173",
+    "verify": "npm run typecheck && npm run test"
+  },
+  "keywords": [
+    "a-share",
+    "china-stock-market",
+    "financial-data",
+    "hithink",
+    "tonghuashun",
+    "market-sentiment",
+    "qdii",
+    "webhook",
+    "dashboard",
+    "byok"
+  ],
+  "author": "aaronlab",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaronlab/ashare-pulse.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
