@@ -1,0 +1,1936 @@
+{
+  "meta": {
+    "brandName": "A股盘后脉搏 · AShare Pulse",
+    "tradeDate": "2026-12-11",
+    "generatedAt": "2026-12-12T15:46:54.635Z",
+    "isDemo": true,
+    "publicUrl": "https://aaronlab.github.io/ashare-pulse/",
+    "warnings": []
+  },
+  "indices": [
+    {
+      "thscode": "000001.SH",
+      "name": "上证指数",
+      "lastPrice": 3428.64,
+      "change": 31.42,
+      "changePct": 0.92,
+      "turnover": 682400000000
+    },
+    {
+      "thscode": "399001.SZ",
+      "name": "深证成指",
+      "lastPrice": 10942.18,
+      "change": 158.73,
+      "changePct": 1.47,
+      "turnover": 964500000000
+    },
+    {
+      "thscode": "399006.SZ",
+      "name": "创业板指",
+      "lastPrice": 2286.51,
+      "change": 46.88,
+      "changePct": 2.09,
+      "turnover": 458900000000
+    },
+    {
+      "thscode": "000688.SH",
+      "name": "科创50",
+      "lastPrice": 1054.32,
+      "change": 29.18,
+      "changePct": 2.85,
+      "turnover": 149200000000
+    },
+    {
+      "thscode": "000300.SH",
+      "name": "沪深300",
+      "lastPrice": 3982.15,
+      "change": 43.25,
+      "changePct": 1.1,
+      "turnover": 392000000000
+    },
+    {
+      "thscode": "899050.BJ",
+      "name": "北证50",
+      "lastPrice": 1318.77,
+      "change": 21.45,
+      "changePct": 1.65,
+      "turnover": 29800000000
+    }
+  ],
+  "sentiment": {
+    "score": 85,
+    "regime": "高潮",
+    "headline": "赚钱效应显著放大，连板高度与封板率共振，需留意次日分歧承接",
+    "sealRatePct": 76.5,
+    "breakRatePct": 23.5,
+    "limitUpCount": 78,
+    "limitDownCount": 6,
+    "limitBreakCount": 24,
+    "touchedLimitUpCount": 102,
+    "maxBoardHeight": 6,
+    "avgPromotionRatePct": 47.8,
+    "totalSealMoney": 5385300000,
+    "breakdown": {
+      "sealRateScore": 24.3,
+      "limitRatioScore": 24.4,
+      "heightScore": 17.1,
+      "promotionScore": 19.1
+    }
+  },
+  "themes": [
+    {
+      "theme": "国产替代",
+      "limitUpCount": 4,
+      "totalSealMoney": 1765300000,
+      "maxBoard": 6,
+      "dragonTigerMentions": 1,
+      "leaders": [
+        {
+          "thscode": "603986.SH",
+          "name": "兆易创新",
+          "continueDayText": "6连板",
+          "continueDayCnt": 6,
+          "limitUpTime": "09:33",
+          "sealMoney": 684200000
+        },
+        {
+          "thscode": "002371.SZ",
+          "name": "北方华创",
+          "continueDayText": "5连板",
+          "continueDayCnt": 5,
+          "limitUpTime": "09:42",
+          "sealMoney": 492100000
+        },
+        {
+          "thscode": "688041.SH",
+          "name": "海光信息",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "10:44",
+          "sealMoney": 374000000
+        },
+        {
+          "thscode": "600584.SH",
+          "name": "长电科技",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "13:14",
+          "sealMoney": 215000000
+        }
+      ]
+    },
+    {
+      "theme": "存储芯片",
+      "limitUpCount": 4,
+      "totalSealMoney": 1480200000,
+      "maxBoard": 6,
+      "dragonTigerMentions": 2,
+      "leaders": [
+        {
+          "thscode": "603986.SH",
+          "name": "兆易创新",
+          "continueDayText": "6连板",
+          "continueDayCnt": 6,
+          "limitUpTime": "09:33",
+          "sealMoney": 684200000
+        },
+        {
+          "thscode": "688525.SH",
+          "name": "佰维存储",
+          "continueDayText": "3连板",
+          "continueDayCnt": 3,
+          "limitUpTime": "09:39",
+          "sealMoney": 318000000
+        },
+        {
+          "thscode": "301308.SZ",
+          "name": "江波龙",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "09:47",
+          "sealMoney": 263000000
+        },
+        {
+          "thscode": "600584.SH",
+          "name": "长电科技",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "13:14",
+          "sealMoney": 215000000
+        }
+      ]
+    },
+    {
+      "theme": "AI算力",
+      "limitUpCount": 4,
+      "totalSealMoney": 1607000000,
+      "maxBoard": 3,
+      "dragonTigerMentions": 2,
+      "leaders": [
+        {
+          "thscode": "300308.SZ",
+          "name": "中际旭创",
+          "continueDayText": "3连板",
+          "continueDayCnt": 3,
+          "limitUpTime": "09:51",
+          "sealMoney": 536000000
+        },
+        {
+          "thscode": "601138.SH",
+          "name": "工业富联",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "11:02",
+          "sealMoney": 452000000
+        },
+        {
+          "thscode": "688041.SH",
+          "name": "海光信息",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "10:44",
+          "sealMoney": 374000000
+        },
+        {
+          "thscode": "300502.SZ",
+          "name": "新易盛",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "13:41",
+          "sealMoney": 245000000
+        }
+      ]
+    },
+    {
+      "theme": "人形机器人",
+      "limitUpCount": 3,
+      "totalSealMoney": 649000000,
+      "maxBoard": 3,
+      "dragonTigerMentions": 1,
+      "leaders": [
+        {
+          "thscode": "002050.SZ",
+          "name": "三花智控",
+          "continueDayText": "3连板",
+          "continueDayCnt": 3,
+          "limitUpTime": "10:28",
+          "sealMoney": 287000000
+        },
+        {
+          "thscode": "002896.SZ",
+          "name": "中大力德",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "10:19",
+          "sealMoney": 194000000
+        },
+        {
+          "thscode": "688017.SH",
+          "name": "绿的谐波",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "14:18",
+          "sealMoney": 168000000
+        }
+      ]
+    },
+    {
+      "theme": "AI端侧存储",
+      "limitUpCount": 2,
+      "totalSealMoney": 1002200000,
+      "maxBoard": 6,
+      "dragonTigerMentions": 1,
+      "leaders": [
+        {
+          "thscode": "603986.SH",
+          "name": "兆易创新",
+          "continueDayText": "6连板",
+          "continueDayCnt": 6,
+          "limitUpTime": "09:33",
+          "sealMoney": 684200000
+        },
+        {
+          "thscode": "688525.SH",
+          "name": "佰维存储",
+          "continueDayText": "3连板",
+          "continueDayCnt": 3,
+          "limitUpTime": "09:39",
+          "sealMoney": 318000000
+        }
+      ]
+    },
+    {
+      "theme": "AI眼镜",
+      "limitUpCount": 2,
+      "totalSealMoney": 577000000,
+      "maxBoard": 4,
+      "dragonTigerMentions": 0,
+      "leaders": [
+        {
+          "thscode": "002475.SZ",
+          "name": "立讯精密",
+          "continueDayText": "4连板",
+          "continueDayCnt": 4,
+          "limitUpTime": "10:15",
+          "sealMoney": 391000000
+        },
+        {
+          "thscode": "002241.SZ",
+          "name": "歌尔股份",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "13:26",
+          "sealMoney": 186000000
+        }
+      ]
+    },
+    {
+      "theme": "消费电子",
+      "limitUpCount": 2,
+      "totalSealMoney": 577000000,
+      "maxBoard": 4,
+      "dragonTigerMentions": 0,
+      "leaders": [
+        {
+          "thscode": "002475.SZ",
+          "name": "立讯精密",
+          "continueDayText": "4连板",
+          "continueDayCnt": 4,
+          "limitUpTime": "10:15",
+          "sealMoney": 391000000
+        },
+        {
+          "thscode": "002241.SZ",
+          "name": "歌尔股份",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "13:26",
+          "sealMoney": 186000000
+        }
+      ]
+    },
+    {
+      "theme": "CPO光模块",
+      "limitUpCount": 2,
+      "totalSealMoney": 781000000,
+      "maxBoard": 3,
+      "dragonTigerMentions": 1,
+      "leaders": [
+        {
+          "thscode": "300308.SZ",
+          "name": "中际旭创",
+          "continueDayText": "3连板",
+          "continueDayCnt": 3,
+          "limitUpTime": "09:51",
+          "sealMoney": 536000000
+        },
+        {
+          "thscode": "300502.SZ",
+          "name": "新易盛",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "13:41",
+          "sealMoney": 245000000
+        }
+      ]
+    },
+    {
+      "theme": "企业级SSD",
+      "limitUpCount": 2,
+      "totalSealMoney": 581000000,
+      "maxBoard": 3,
+      "dragonTigerMentions": 1,
+      "leaders": [
+        {
+          "thscode": "688525.SH",
+          "name": "佰维存储",
+          "continueDayText": "3连板",
+          "continueDayCnt": 3,
+          "limitUpTime": "09:39",
+          "sealMoney": 318000000
+        },
+        {
+          "thscode": "301308.SZ",
+          "name": "江波龙",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "09:47",
+          "sealMoney": 263000000
+        }
+      ]
+    },
+    {
+      "theme": "减速器",
+      "limitUpCount": 2,
+      "totalSealMoney": 362000000,
+      "maxBoard": 2,
+      "dragonTigerMentions": 0,
+      "leaders": [
+        {
+          "thscode": "002896.SZ",
+          "name": "中大力德",
+          "continueDayText": "2连板",
+          "continueDayCnt": 2,
+          "limitUpTime": "10:19",
+          "sealMoney": 194000000
+        },
+        {
+          "thscode": "688017.SH",
+          "name": "绿的谐波",
+          "continueDayText": "首板",
+          "continueDayCnt": 1,
+          "limitUpTime": "14:18",
+          "sealMoney": 168000000
+        }
+      ]
+    },
+    {
+      "theme": "半导体设备",
+      "limitUpCount": 1,
+      "totalSealMoney": 492100000,
+      "maxBoard": 5,
+      "dragonTigerMentions": 0,
+      "leaders": [
+        {
+          "thscode": "002371.SZ",
+          "name": "北方华创",
+          "continueDayText": "5连板",
+          "continueDayCnt": 5,
+          "limitUpTime": "09:42",
+          "sealMoney": 492100000
+        }
+      ]
+    },
+    {
+      "theme": "AI算力PCB",
+      "limitUpCount": 1,
+      "totalSealMoney": 428000000,
+      "maxBoard": 4,
+      "dragonTigerMentions": 1,
+      "leaders": [
+        {
+          "thscode": "300476.SZ",
+          "name": "胜宏科技",
+          "continueDayText": "4连板",
+          "continueDayCnt": 4,
+          "limitUpTime": "10:08",
+          "sealMoney": 428000000
+        }
+      ]
+    }
+  ],
+  "ladderTiers": [
+    {
+      "boardNum": 6,
+      "label": "6连板",
+      "count": 1,
+      "promotionRatePct": 67,
+      "stocks": [
+        {
+          "thscode": "603986.SH",
+          "name": "兆易创新",
+          "limitUpTime": "09:33",
+          "reason": "存储芯片+AI端侧存储+国产替代",
+          "sealMoney": 684200000
+        }
+      ]
+    },
+    {
+      "boardNum": 5,
+      "label": "5连板",
+      "count": 1,
+      "promotionRatePct": 67,
+      "stocks": [
+        {
+          "thscode": "002371.SZ",
+          "name": "北方华创",
+          "limitUpTime": "09:42",
+          "reason": "半导体设备+国产替代",
+          "sealMoney": 492100000
+        }
+      ]
+    },
+    {
+      "boardNum": 4,
+      "label": "4连板",
+      "count": 2,
+      "promotionRatePct": 50,
+      "stocks": [
+        {
+          "thscode": "300476.SZ",
+          "name": "胜宏科技",
+          "limitUpTime": "10:08",
+          "reason": "AI算力PCB+英伟达产业链",
+          "sealMoney": 428000000
+        },
+        {
+          "thscode": "002475.SZ",
+          "name": "立讯精密",
+          "limitUpTime": "10:15",
+          "reason": "AI眼镜+消费电子+端侧AI",
+          "sealMoney": 391000000
+        }
+      ]
+    },
+    {
+      "boardNum": 3,
+      "label": "3连板",
+      "count": 6,
+      "promotionRatePct": 42,
+      "stocks": [
+        {
+          "thscode": "300308.SZ",
+          "name": "中际旭创",
+          "limitUpTime": "09:51",
+          "reason": "CPO光模块+AI算力",
+          "sealMoney": 536000000
+        },
+        {
+          "thscode": "688525.SH",
+          "name": "佰维存储",
+          "limitUpTime": "09:39",
+          "reason": "存储芯片+企业级SSD+AI端侧存储",
+          "sealMoney": 318000000
+        },
+        {
+          "thscode": "002050.SZ",
+          "name": "三花智控",
+          "limitUpTime": "10:28",
+          "reason": "人形机器人+特斯拉产业链",
+          "sealMoney": 287000000
+        }
+      ]
+    },
+    {
+      "boardNum": 2,
+      "label": "2连板",
+      "count": 16,
+      "promotionRatePct": 32,
+      "stocks": [
+        {
+          "thscode": "601138.SH",
+          "name": "工业富联",
+          "limitUpTime": "11:02",
+          "reason": "AI算力+液冷服务器",
+          "sealMoney": 452000000
+        },
+        {
+          "thscode": "688041.SH",
+          "name": "海光信息",
+          "limitUpTime": "10:44",
+          "reason": "国产算力芯片+AI算力+国产替代",
+          "sealMoney": 374000000
+        },
+        {
+          "thscode": "301308.SZ",
+          "name": "江波龙",
+          "limitUpTime": "09:47",
+          "reason": "存储芯片+企业级SSD",
+          "sealMoney": 263000000
+        },
+        {
+          "thscode": "002896.SZ",
+          "name": "中大力德",
+          "limitUpTime": "10:19",
+          "reason": "人形机器人+减速器",
+          "sealMoney": 194000000
+        }
+      ]
+    },
+    {
+      "boardNum": 1,
+      "label": "首板",
+      "count": 52,
+      "promotionRatePct": null,
+      "stocks": [
+        {
+          "thscode": "300502.SZ",
+          "name": "新易盛",
+          "limitUpTime": "13:41",
+          "reason": "CPO光模块+AI算力",
+          "sealMoney": 245000000
+        },
+        {
+          "thscode": "600584.SH",
+          "name": "长电科技",
+          "limitUpTime": "13:14",
+          "reason": "存储芯片+先进封装+国产替代",
+          "sealMoney": 215000000
+        },
+        {
+          "thscode": "002241.SZ",
+          "name": "歌尔股份",
+          "limitUpTime": "13:26",
+          "reason": "AI眼镜+消费电子",
+          "sealMoney": 186000000
+        },
+        {
+          "thscode": "688017.SH",
+          "name": "绿的谐波",
+          "limitUpTime": "14:18",
+          "reason": "人形机器人+减速器",
+          "sealMoney": 168000000
+        },
+        {
+          "thscode": "002407.SZ",
+          "name": "多氟多",
+          "limitUpTime": "14:05",
+          "reason": "固态电池+六氟磷酸锂+新能源",
+          "sealMoney": 152000000
+        }
+      ]
+    }
+  ],
+  "recentLadderHeightTrend": [
+    {
+      "date": "12-07",
+      "maxBoard": 2,
+      "multiBoardCount": 1
+    },
+    {
+      "date": "12-08",
+      "maxBoard": 3,
+      "multiBoardCount": 2
+    },
+    {
+      "date": "12-09",
+      "maxBoard": 4,
+      "multiBoardCount": 3
+    },
+    {
+      "date": "12-10",
+      "maxBoard": 5,
+      "multiBoardCount": 5
+    },
+    {
+      "date": "12-11",
+      "maxBoard": 6,
+      "multiBoardCount": 9
+    }
+  ],
+  "limitUpPool": [
+    {
+      "thscode": "603986.SH",
+      "ticker": "603986",
+      "name": "兆易创新",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 136.4,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "09:33",
+      "limit_up_reason": "存储芯片+AI端侧存储+国产替代",
+      "continue_day_text": "6连板",
+      "continue_day_cnt": 6,
+      "seal_money": 684200000,
+      "max_seal_money": 812000000
+    },
+    {
+      "thscode": "002371.SZ",
+      "ticker": "002371",
+      "name": "北方华创",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 412.5,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "09:42",
+      "limit_up_reason": "半导体设备+国产替代",
+      "continue_day_text": "5连板",
+      "continue_day_cnt": 5,
+      "seal_money": 492100000,
+      "max_seal_money": 620000000
+    },
+    {
+      "thscode": "300476.SZ",
+      "ticker": "300476",
+      "name": "胜宏科技",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 68.4,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "10:08",
+      "limit_up_reason": "AI算力PCB+英伟达产业链",
+      "continue_day_text": "4连板",
+      "continue_day_cnt": 4,
+      "seal_money": 428000000,
+      "max_seal_money": 515000000
+    },
+    {
+      "thscode": "002475.SZ",
+      "ticker": "002475",
+      "name": "立讯精密",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 46.75,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "10:15",
+      "limit_up_reason": "AI眼镜+消费电子+端侧AI",
+      "continue_day_text": "4连板",
+      "continue_day_cnt": 4,
+      "seal_money": 391000000,
+      "max_seal_money": 440000000
+    },
+    {
+      "thscode": "300308.SZ",
+      "ticker": "300308",
+      "name": "中际旭创",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 164.28,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "09:51",
+      "limit_up_reason": "CPO光模块+AI算力",
+      "continue_day_text": "3连板",
+      "continue_day_cnt": 3,
+      "seal_money": 536000000,
+      "max_seal_money": 601000000
+    },
+    {
+      "thscode": "688525.SH",
+      "ticker": "688525",
+      "name": "佰维存储",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 82.56,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "09:39",
+      "limit_up_reason": "存储芯片+企业级SSD+AI端侧存储",
+      "continue_day_text": "3连板",
+      "continue_day_cnt": 3,
+      "seal_money": 318000000,
+      "max_seal_money": 390000000
+    },
+    {
+      "thscode": "002050.SZ",
+      "ticker": "002050",
+      "name": "三花智控",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 34.87,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "10:28",
+      "limit_up_reason": "人形机器人+特斯拉产业链",
+      "continue_day_text": "3连板",
+      "continue_day_cnt": 3,
+      "seal_money": 287000000,
+      "max_seal_money": 330000000
+    },
+    {
+      "thscode": "601138.SH",
+      "ticker": "601138",
+      "name": "工业富联",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 29.92,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "11:02",
+      "limit_up_reason": "AI算力+液冷服务器",
+      "continue_day_text": "2连板",
+      "continue_day_cnt": 2,
+      "seal_money": 452000000,
+      "max_seal_money": 498000000
+    },
+    {
+      "thscode": "688041.SH",
+      "ticker": "688041",
+      "name": "海光信息",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 158.64,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "10:44",
+      "limit_up_reason": "国产算力芯片+AI算力+国产替代",
+      "continue_day_text": "2连板",
+      "continue_day_cnt": 2,
+      "seal_money": 374000000,
+      "max_seal_money": 420000000
+    },
+    {
+      "thscode": "301308.SZ",
+      "ticker": "301308",
+      "name": "江波龙",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 112.2,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "09:47",
+      "limit_up_reason": "存储芯片+企业级SSD",
+      "continue_day_text": "2连板",
+      "continue_day_cnt": 2,
+      "seal_money": 263000000,
+      "max_seal_money": 305000000
+    },
+    {
+      "thscode": "002896.SZ",
+      "ticker": "002896",
+      "name": "中大力德",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 62.15,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "10:19",
+      "limit_up_reason": "人形机器人+减速器",
+      "continue_day_text": "2连板",
+      "continue_day_cnt": 2,
+      "seal_money": 194000000,
+      "max_seal_money": 230000000
+    },
+    {
+      "thscode": "600584.SH",
+      "ticker": "600584",
+      "name": "长电科技",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 44.33,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "13:14",
+      "limit_up_reason": "存储芯片+先进封装+国产替代",
+      "continue_day_text": "首板",
+      "continue_day_cnt": 1,
+      "seal_money": 215000000,
+      "max_seal_money": 256000000
+    },
+    {
+      "thscode": "002241.SZ",
+      "ticker": "002241",
+      "name": "歌尔股份",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 27.61,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "13:26",
+      "limit_up_reason": "AI眼镜+消费电子",
+      "continue_day_text": "首板",
+      "continue_day_cnt": 1,
+      "seal_money": 186000000,
+      "max_seal_money": 210000000
+    },
+    {
+      "thscode": "300502.SZ",
+      "ticker": "300502",
+      "name": "新易盛",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 138.96,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "13:41",
+      "limit_up_reason": "CPO光模块+AI算力",
+      "continue_day_text": "首板",
+      "continue_day_cnt": 1,
+      "seal_money": 245000000,
+      "max_seal_money": 290000000
+    },
+    {
+      "thscode": "002407.SZ",
+      "ticker": "002407",
+      "name": "多氟多",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 19.47,
+      "price_change_ratio_pct": 10,
+      "limit_up_time": "14:05",
+      "limit_up_reason": "固态电池+六氟磷酸锂+新能源",
+      "continue_day_text": "首板",
+      "continue_day_cnt": 1,
+      "seal_money": 152000000,
+      "max_seal_money": 179000000
+    },
+    {
+      "thscode": "688017.SH",
+      "ticker": "688017",
+      "name": "绿的谐波",
+      "is_st": false,
+      "is_new": false,
+      "last_price": 142.8,
+      "price_change_ratio_pct": 20,
+      "limit_up_time": "14:18",
+      "limit_up_reason": "人形机器人+减速器",
+      "continue_day_text": "首板",
+      "continue_day_cnt": 1,
+      "seal_money": 168000000,
+      "max_seal_money": 195000000
+    }
+  ],
+  "limitDownPool": [
+    {
+      "thscode": "000516.SZ",
+      "ticker": "000516",
+      "name": "国际医学",
+      "last_price": 5.22,
+      "price_change_ratio_pct": -10,
+      "first_limit_time": "10:12",
+      "last_limit_time": "14:48",
+      "turnover_ratio_pct": 6.8
+    },
+    {
+      "thscode": "600604.SH",
+      "ticker": "600604",
+      "name": "市北高新",
+      "last_price": 4.59,
+      "price_change_ratio_pct": -10,
+      "first_limit_time": "13:34",
+      "last_limit_time": "14:52",
+      "turnover_ratio_pct": 8.4
+    },
+    {
+      "thscode": "002195.SZ",
+      "ticker": "002195",
+      "name": "岩山科技",
+      "last_price": 5.04,
+      "price_change_ratio_pct": -10,
+      "first_limit_time": "14:15",
+      "last_limit_time": "14:55",
+      "turnover_ratio_pct": 14.2
+    },
+    {
+      "thscode": "603000.SH",
+      "ticker": "603000",
+      "name": "人民网",
+      "last_price": 21.15,
+      "price_change_ratio_pct": -10,
+      "first_limit_time": "14:22",
+      "last_limit_time": "14:57",
+      "turnover_ratio_pct": 9.1
+    }
+  ],
+  "limitBreakPool": [
+    {
+      "thscode": "000977.SZ",
+      "ticker": "000977",
+      "name": "浪潮信息",
+      "last_price": 58.6,
+      "price_change_ratio_pct": 7.42,
+      "open_times": 4,
+      "turnover_ratio_pct": 13.8,
+      "turnover": 11240000000
+    },
+    {
+      "thscode": "300750.SZ",
+      "ticker": "300750",
+      "name": "宁德时代",
+      "last_price": 274.2,
+      "price_change_ratio_pct": 6.85,
+      "open_times": 2,
+      "turnover_ratio_pct": 2.9,
+      "turnover": 14820000000
+    },
+    {
+      "thscode": "002230.SZ",
+      "ticker": "002230",
+      "name": "科大讯飞",
+      "last_price": 54.1,
+      "price_change_ratio_pct": 5.91,
+      "open_times": 3,
+      "turnover_ratio_pct": 9.4,
+      "turnover": 8650000000
+    },
+    {
+      "thscode": "600418.SH",
+      "ticker": "600418",
+      "name": "江淮汽车",
+      "last_price": 42.3,
+      "price_change_ratio_pct": 4.82,
+      "open_times": 3,
+      "turnover_ratio_pct": 11.2,
+      "turnover": 7420000000
+    }
+  ],
+  "smartMoney": {
+    "tradeDate": "2026-12-11",
+    "totalStockCount": 38,
+    "topOrgBuy": [
+      {
+        "thscode": "300308.SZ",
+        "ticker": "300308",
+        "name": "中际旭创",
+        "concept_list": [
+          {
+            "name": "CPO光模块"
+          },
+          {
+            "name": "AI算力"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 715000000,
+        "net_rate": 0.118,
+        "buy_value": 1185000000,
+        "sell_value": 470000000,
+        "range_days": 1,
+        "org_net_value": 521000000,
+        "org_net_rate": 0.086,
+        "org_buy_num": 4,
+        "org_sell_num": 1,
+        "hot_money_net_value": 194000000
+      },
+      {
+        "thscode": "603986.SH",
+        "ticker": "603986",
+        "name": "兆易创新",
+        "concept_list": [
+          {
+            "name": "存储芯片"
+          },
+          {
+            "name": "国产替代"
+          }
+        ],
+        "change": 0.1,
+        "net_value": 842500000,
+        "net_rate": 0.142,
+        "buy_value": 1324000000,
+        "sell_value": 481500000,
+        "range_days": 1,
+        "org_net_value": 468000000,
+        "org_net_rate": 0.079,
+        "org_buy_num": 3,
+        "org_sell_num": 1,
+        "hot_money_net_value": 312000000
+      },
+      {
+        "thscode": "300476.SZ",
+        "ticker": "300476",
+        "name": "胜宏科技",
+        "concept_list": [
+          {
+            "name": "AI算力PCB"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 386000000,
+        "net_rate": 0.105,
+        "buy_value": 662000000,
+        "sell_value": 276000000,
+        "range_days": 1,
+        "org_net_value": 294000000,
+        "org_net_rate": 0.08,
+        "org_buy_num": 3,
+        "org_sell_num": 1,
+        "hot_money_net_value": 92000000
+      },
+      {
+        "thscode": "688525.SH",
+        "ticker": "688525",
+        "name": "佰维存储",
+        "concept_list": [
+          {
+            "name": "存储芯片"
+          },
+          {
+            "name": "企业级SSD"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 492000000,
+        "net_rate": 0.134,
+        "buy_value": 780000000,
+        "sell_value": 288000000,
+        "range_days": 1,
+        "org_net_value": 218000000,
+        "org_net_rate": 0.059,
+        "org_buy_num": 2,
+        "org_sell_num": 0,
+        "hot_money_net_value": 274000000
+      }
+    ],
+    "topNetBuy": [
+      {
+        "thscode": "603986.SH",
+        "ticker": "603986",
+        "name": "兆易创新",
+        "concept_list": [
+          {
+            "name": "存储芯片"
+          },
+          {
+            "name": "AI端侧存储"
+          },
+          {
+            "name": "国产替代"
+          }
+        ],
+        "change": 0.1,
+        "net_value": 842500000,
+        "net_rate": 0.142,
+        "hot_rank": 1,
+        "buy_value": 1324000000,
+        "sell_value": 481500000,
+        "limit_reason": "存储芯片+AI端侧存储",
+        "range_days": 1,
+        "org_net_value": 468000000,
+        "org_net_rate": 0.079,
+        "org_buy_num": 3,
+        "org_sell_num": 1,
+        "amount": 5930000000,
+        "hot_money_net_value": 312000000,
+        "hot_money_net_rate": 0.052
+      },
+      {
+        "thscode": "300308.SZ",
+        "ticker": "300308",
+        "name": "中际旭创",
+        "concept_list": [
+          {
+            "name": "CPO光模块"
+          },
+          {
+            "name": "AI算力"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 715000000,
+        "net_rate": 0.118,
+        "hot_rank": 3,
+        "buy_value": 1185000000,
+        "sell_value": 470000000,
+        "limit_reason": "CPO光模块+AI算力",
+        "range_days": 1,
+        "org_net_value": 521000000,
+        "org_net_rate": 0.086,
+        "org_buy_num": 4,
+        "org_sell_num": 1,
+        "amount": 6059000000,
+        "hot_money_net_value": 194000000,
+        "hot_money_net_rate": 0.032
+      },
+      {
+        "thscode": "688525.SH",
+        "ticker": "688525",
+        "name": "佰维存储",
+        "concept_list": [
+          {
+            "name": "存储芯片"
+          },
+          {
+            "name": "企业级SSD"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 492000000,
+        "net_rate": 0.134,
+        "hot_rank": 4,
+        "buy_value": 780000000,
+        "sell_value": 288000000,
+        "limit_reason": "存储芯片+企业级SSD",
+        "range_days": 1,
+        "org_net_value": 218000000,
+        "org_net_rate": 0.059,
+        "org_buy_num": 2,
+        "org_sell_num": 0,
+        "amount": 3670000000,
+        "hot_money_net_value": 274000000,
+        "hot_money_net_rate": 0.075
+      },
+      {
+        "thscode": "300476.SZ",
+        "ticker": "300476",
+        "name": "胜宏科技",
+        "concept_list": [
+          {
+            "name": "AI算力PCB"
+          },
+          {
+            "name": "AI算力"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 386000000,
+        "net_rate": 0.105,
+        "hot_rank": 6,
+        "buy_value": 662000000,
+        "sell_value": 276000000,
+        "limit_reason": "AI算力PCB+英伟达产业链",
+        "range_days": 1,
+        "org_net_value": 294000000,
+        "org_net_rate": 0.08,
+        "org_buy_num": 3,
+        "org_sell_num": 1,
+        "amount": 3676000000,
+        "hot_money_net_value": 92000000,
+        "hot_money_net_rate": 0.025
+      },
+      {
+        "thscode": "002050.SZ",
+        "ticker": "002050",
+        "name": "三花智控",
+        "concept_list": [
+          {
+            "name": "人形机器人"
+          },
+          {
+            "name": "特斯拉产业链"
+          }
+        ],
+        "change": 0.1,
+        "net_value": 312000000,
+        "net_rate": 0.089,
+        "hot_rank": 8,
+        "buy_value": 548000000,
+        "sell_value": 236000000,
+        "limit_reason": "人形机器人+特斯拉产业链",
+        "range_days": 1,
+        "org_net_value": 185000000,
+        "org_net_rate": 0.053,
+        "org_buy_num": 2,
+        "org_sell_num": 1,
+        "amount": 3505000000,
+        "hot_money_net_value": 127000000,
+        "hot_money_net_rate": 0.036
+      }
+    ],
+    "topHotMoneySeats": [
+      {
+        "name": "章盟主",
+        "buying": 342000000,
+        "rows": [
+          {
+            "thscode": "603986.SH",
+            "ticker": "603986",
+            "name": "兆易创新",
+            "change": 0.1,
+            "net_value": 842500000,
+            "net_rate": 0.142,
+            "buy_value": 224000000,
+            "sell_value": 12000000,
+            "range_days": 1,
+            "hot_money_item_net_value": 212000000
+          },
+          {
+            "thscode": "688525.SH",
+            "ticker": "688525",
+            "name": "佰维存储",
+            "change": 0.2,
+            "net_value": 492000000,
+            "net_rate": 0.134,
+            "buy_value": 130000000,
+            "sell_value": 0,
+            "range_days": 1,
+            "hot_money_item_net_value": 130000000
+          }
+        ]
+      },
+      {
+        "name": "方新侠",
+        "buying": 238000000,
+        "rows": [
+          {
+            "thscode": "300308.SZ",
+            "ticker": "300308",
+            "name": "中际旭创",
+            "change": 0.2,
+            "net_value": 715000000,
+            "net_rate": 0.118,
+            "buy_value": 156000000,
+            "sell_value": 10000000,
+            "range_days": 1,
+            "hot_money_item_net_value": 146000000
+          },
+          {
+            "thscode": "300476.SZ",
+            "ticker": "300476",
+            "name": "胜宏科技",
+            "change": 0.2,
+            "net_value": 386000000,
+            "net_rate": 0.105,
+            "buy_value": 92000000,
+            "sell_value": 0,
+            "range_days": 1,
+            "hot_money_item_net_value": 92000000
+          }
+        ]
+      },
+      {
+        "name": "呼家楼",
+        "buying": 179000000,
+        "rows": [
+          {
+            "thscode": "002050.SZ",
+            "ticker": "002050",
+            "name": "三花智控",
+            "change": 0.1,
+            "net_value": 312000000,
+            "net_rate": 0.089,
+            "buy_value": 127000000,
+            "sell_value": 0,
+            "range_days": 1,
+            "hot_money_item_net_value": 127000000
+          },
+          {
+            "thscode": "002475.SZ",
+            "ticker": "002475",
+            "name": "立讯精密",
+            "change": 0.1,
+            "net_value": 215000000,
+            "net_rate": 0.061,
+            "buy_value": 52000000,
+            "sell_value": 0,
+            "range_days": 1,
+            "hot_money_item_net_value": 52000000
+          }
+        ]
+      }
+    ],
+    "dualDriven": [
+      {
+        "thscode": "603986.SH",
+        "ticker": "603986",
+        "name": "兆易创新",
+        "concept_list": [
+          {
+            "name": "存储芯片"
+          },
+          {
+            "name": "AI端侧存储"
+          },
+          {
+            "name": "国产替代"
+          }
+        ],
+        "change": 0.1,
+        "net_value": 842500000,
+        "net_rate": 0.142,
+        "hot_rank": 1,
+        "buy_value": 1324000000,
+        "sell_value": 481500000,
+        "limit_reason": "存储芯片+AI端侧存储",
+        "range_days": 1,
+        "org_net_value": 468000000,
+        "org_net_rate": 0.079,
+        "org_buy_num": 3,
+        "org_sell_num": 1,
+        "amount": 5930000000,
+        "hot_money_net_value": 312000000,
+        "hot_money_net_rate": 0.052
+      },
+      {
+        "thscode": "300308.SZ",
+        "ticker": "300308",
+        "name": "中际旭创",
+        "concept_list": [
+          {
+            "name": "CPO光模块"
+          },
+          {
+            "name": "AI算力"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 715000000,
+        "net_rate": 0.118,
+        "hot_rank": 3,
+        "buy_value": 1185000000,
+        "sell_value": 470000000,
+        "limit_reason": "CPO光模块+AI算力",
+        "range_days": 1,
+        "org_net_value": 521000000,
+        "org_net_rate": 0.086,
+        "org_buy_num": 4,
+        "org_sell_num": 1,
+        "amount": 6059000000,
+        "hot_money_net_value": 194000000,
+        "hot_money_net_rate": 0.032
+      },
+      {
+        "thscode": "688525.SH",
+        "ticker": "688525",
+        "name": "佰维存储",
+        "concept_list": [
+          {
+            "name": "存储芯片"
+          },
+          {
+            "name": "企业级SSD"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 492000000,
+        "net_rate": 0.134,
+        "hot_rank": 4,
+        "buy_value": 780000000,
+        "sell_value": 288000000,
+        "limit_reason": "存储芯片+企业级SSD",
+        "range_days": 1,
+        "org_net_value": 218000000,
+        "org_net_rate": 0.059,
+        "org_buy_num": 2,
+        "org_sell_num": 0,
+        "amount": 3670000000,
+        "hot_money_net_value": 274000000,
+        "hot_money_net_rate": 0.075
+      },
+      {
+        "thscode": "300476.SZ",
+        "ticker": "300476",
+        "name": "胜宏科技",
+        "concept_list": [
+          {
+            "name": "AI算力PCB"
+          },
+          {
+            "name": "AI算力"
+          }
+        ],
+        "change": 0.2,
+        "net_value": 386000000,
+        "net_rate": 0.105,
+        "hot_rank": 6,
+        "buy_value": 662000000,
+        "sell_value": 276000000,
+        "limit_reason": "AI算力PCB+英伟达产业链",
+        "range_days": 1,
+        "org_net_value": 294000000,
+        "org_net_rate": 0.08,
+        "org_buy_num": 3,
+        "org_sell_num": 1,
+        "amount": 3676000000,
+        "hot_money_net_value": 92000000,
+        "hot_money_net_rate": 0.025
+      },
+      {
+        "thscode": "002050.SZ",
+        "ticker": "002050",
+        "name": "三花智控",
+        "concept_list": [
+          {
+            "name": "人形机器人"
+          },
+          {
+            "name": "特斯拉产业链"
+          }
+        ],
+        "change": 0.1,
+        "net_value": 312000000,
+        "net_rate": 0.089,
+        "hot_rank": 8,
+        "buy_value": 548000000,
+        "sell_value": 236000000,
+        "limit_reason": "人形机器人+特斯拉产业链",
+        "range_days": 1,
+        "org_net_value": 185000000,
+        "org_net_rate": 0.053,
+        "org_buy_num": 2,
+        "org_sell_num": 1,
+        "amount": 3505000000,
+        "hot_money_net_value": 127000000,
+        "hot_money_net_rate": 0.036
+      }
+    ]
+  },
+  "resonance": [
+    {
+      "thscode": "603986.SH",
+      "ticker": "603986",
+      "name": "兆易创新",
+      "signals": [
+        "连板(6连板)",
+        "机构净买",
+        "游资净买",
+        "热股#1",
+        "人气飙升"
+      ],
+      "signalCount": 5,
+      "changePct": 10,
+      "hotRank": 1,
+      "skyrocketChange": 63,
+      "continueDayText": "6连板",
+      "orgNetValue": 468000000,
+      "dragonTigerNetValue": 842500000,
+      "reason": "存储芯片+AI端侧存储+国产替代"
+    },
+    {
+      "thscode": "688525.SH",
+      "ticker": "688525",
+      "name": "佰维存储",
+      "signals": [
+        "连板(3连板)",
+        "机构净买",
+        "游资净买",
+        "热股#3",
+        "人气飙升"
+      ],
+      "signalCount": 5,
+      "changePct": 20,
+      "hotRank": 3,
+      "skyrocketChange": 86,
+      "continueDayText": "3连板",
+      "orgNetValue": 218000000,
+      "dragonTigerNetValue": 492000000,
+      "reason": "存储芯片+企业级SSD+AI端侧存储"
+    },
+    {
+      "thscode": "300308.SZ",
+      "ticker": "300308",
+      "name": "中际旭创",
+      "signals": [
+        "连板(3连板)",
+        "机构净买",
+        "游资净买",
+        "热股#2"
+      ],
+      "signalCount": 4,
+      "changePct": 20,
+      "hotRank": 2,
+      "skyrocketChange": null,
+      "continueDayText": "3连板",
+      "orgNetValue": 521000000,
+      "dragonTigerNetValue": 715000000,
+      "reason": "CPO光模块+AI算力"
+    },
+    {
+      "thscode": "300476.SZ",
+      "ticker": "300476",
+      "name": "胜宏科技",
+      "signals": [
+        "连板(4连板)",
+        "机构净买",
+        "游资净买",
+        "热股#6"
+      ],
+      "signalCount": 4,
+      "changePct": 20,
+      "hotRank": 6,
+      "skyrocketChange": null,
+      "continueDayText": "4连板",
+      "orgNetValue": 294000000,
+      "dragonTigerNetValue": 386000000,
+      "reason": "AI算力PCB+英伟达产业链"
+    },
+    {
+      "thscode": "002050.SZ",
+      "ticker": "002050",
+      "name": "三花智控",
+      "signals": [
+        "连板(3连板)",
+        "机构净买",
+        "游资净买",
+        "热股#5"
+      ],
+      "signalCount": 4,
+      "changePct": 10,
+      "hotRank": 5,
+      "skyrocketChange": null,
+      "continueDayText": "3连板",
+      "orgNetValue": 185000000,
+      "dragonTigerNetValue": 312000000,
+      "reason": "人形机器人+特斯拉产业链"
+    },
+    {
+      "thscode": "002371.SZ",
+      "ticker": "002371",
+      "name": "北方华创",
+      "signals": [
+        "连板(5连板)",
+        "热股#4"
+      ],
+      "signalCount": 2,
+      "changePct": 10,
+      "hotRank": 4,
+      "skyrocketChange": null,
+      "continueDayText": "5连板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "半导体设备+国产替代"
+    },
+    {
+      "thscode": "002475.SZ",
+      "ticker": "002475",
+      "name": "立讯精密",
+      "signals": [
+        "连板(4连板)",
+        "热股#7"
+      ],
+      "signalCount": 2,
+      "changePct": 10,
+      "hotRank": 7,
+      "skyrocketChange": null,
+      "continueDayText": "4连板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "AI眼镜+消费电子+端侧AI"
+    },
+    {
+      "thscode": "601138.SH",
+      "ticker": "601138",
+      "name": "工业富联",
+      "signals": [
+        "连板(2连板)",
+        "热股#8"
+      ],
+      "signalCount": 2,
+      "changePct": 10,
+      "hotRank": 8,
+      "skyrocketChange": null,
+      "continueDayText": "2连板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "AI算力+液冷服务器"
+    },
+    {
+      "thscode": "301308.SZ",
+      "ticker": "301308",
+      "name": "江波龙",
+      "signals": [
+        "连板(2连板)",
+        "人气飙升"
+      ],
+      "signalCount": 2,
+      "changePct": 20,
+      "hotRank": null,
+      "skyrocketChange": 74,
+      "continueDayText": "2连板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "存储芯片+企业级SSD"
+    },
+    {
+      "thscode": "002896.SZ",
+      "ticker": "002896",
+      "name": "中大力德",
+      "signals": [
+        "连板(2连板)",
+        "人气飙升"
+      ],
+      "signalCount": 2,
+      "changePct": 10,
+      "hotRank": null,
+      "skyrocketChange": 52,
+      "continueDayText": "2连板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "人形机器人+减速器"
+    },
+    {
+      "thscode": "002241.SZ",
+      "ticker": "002241",
+      "name": "歌尔股份",
+      "signals": [
+        "涨停",
+        "人气飙升"
+      ],
+      "signalCount": 2,
+      "changePct": 10,
+      "hotRank": null,
+      "skyrocketChange": 38,
+      "continueDayText": "首板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "AI眼镜+消费电子"
+    },
+    {
+      "thscode": "300502.SZ",
+      "ticker": "300502",
+      "name": "新易盛",
+      "signals": [
+        "涨停",
+        "人气飙升"
+      ],
+      "signalCount": 2,
+      "changePct": 20,
+      "hotRank": null,
+      "skyrocketChange": 41,
+      "continueDayText": "首板",
+      "orgNetValue": null,
+      "dragonTigerNetValue": null,
+      "reason": "CPO光模块+AI算力"
+    }
+  ],
+  "hotStocks": [
+    {
+      "thscode": "603986.SH",
+      "ticker": "603986",
+      "name": "兆易创新",
+      "rank": 1,
+      "heat": "2845100",
+      "rank_change": 14,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "300308.SZ",
+      "ticker": "300308",
+      "name": "中际旭创",
+      "rank": 2,
+      "heat": "2391400",
+      "rank_change": 9,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "688525.SH",
+      "ticker": "688525",
+      "name": "佰维存储",
+      "rank": 3,
+      "heat": "2104800",
+      "rank_change": 22,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "002371.SZ",
+      "ticker": "002371",
+      "name": "北方华创",
+      "rank": 4,
+      "heat": "1942200",
+      "rank_change": 6,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "002050.SZ",
+      "ticker": "002050",
+      "name": "三花智控",
+      "rank": 5,
+      "heat": "1786500",
+      "rank_change": 18,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "300476.SZ",
+      "ticker": "300476",
+      "name": "胜宏科技",
+      "rank": 6,
+      "heat": "1623000",
+      "rank_change": 11,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "002475.SZ",
+      "ticker": "002475",
+      "name": "立讯精密",
+      "rank": 7,
+      "heat": "1518200",
+      "rank_change": 4,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "601138.SH",
+      "ticker": "601138",
+      "name": "工业富联",
+      "rank": 8,
+      "heat": "1429000",
+      "rank_change": -2,
+      "rank_trend": "down"
+    }
+  ],
+  "skyrocketStocks": [
+    {
+      "thscode": "688525.SH",
+      "ticker": "688525",
+      "name": "佰维存储",
+      "rank": 1,
+      "heat": "2104800",
+      "rank_change": 86,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "301308.SZ",
+      "ticker": "301308",
+      "name": "江波龙",
+      "rank": 2,
+      "heat": "1394200",
+      "rank_change": 74,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "603986.SH",
+      "ticker": "603986",
+      "name": "兆易创新",
+      "rank": 3,
+      "heat": "2845100",
+      "rank_change": 63,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "002896.SZ",
+      "ticker": "002896",
+      "name": "中大力德",
+      "rank": 4,
+      "heat": "1189500",
+      "rank_change": 52,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "300502.SZ",
+      "ticker": "300502",
+      "name": "新易盛",
+      "rank": 5,
+      "heat": "1298000",
+      "rank_change": 41,
+      "rank_trend": "up"
+    },
+    {
+      "thscode": "002241.SZ",
+      "ticker": "002241",
+      "name": "歌尔股份",
+      "rank": 6,
+      "heat": "1084000",
+      "rank_change": 38,
+      "rank_trend": "up"
+    }
+  ],
+  "hotTopics": [
+    {
+      "id": "5093",
+      "title": "大模型参数迈入万亿级：显存瓶颈向企业级 SSD 与端侧存储外溢",
+      "cover": null,
+      "url": "https://news.10jqka.com.cn/",
+      "type": "DEEP_TOPIC",
+      "propagation_chain": "显存瓶颈 -> 企业级SSD扩容 -> 存储芯片与模组量价齐升",
+      "important_flag": 1,
+      "pinned_flag": 1,
+      "pin_label": "架构升级",
+      "source_created_at": "2026-12-11 10:18:00",
+      "source_updated_at": "2026-12-11 14:30:00"
+    },
+    {
+      "id": "5115",
+      "title": "AI 眼镜与端侧硬件放量，核心声光学与精密结构件价值量抬升",
+      "cover": null,
+      "url": "https://news.10jqka.com.cn/",
+      "type": "DEEP_TOPIC",
+      "propagation_chain": "AI端侧出货提速 -> 精密零件价值提升 -> 龙头组装毛利改善",
+      "important_flag": 1,
+      "pinned_flag": 0,
+      "pin_label": "硬件主线",
+      "source_created_at": "2026-12-11 11:05:00",
+      "source_updated_at": "2026-12-11 13:50:00"
+    },
+    {
+      "id": "5128",
+      "title": "800G/1.6T 光模块交付加速，北美算力资本开支验证高景气",
+      "cover": null,
+      "url": "https://news.10jqka.com.cn/",
+      "type": "DEEP_TOPIC",
+      "propagation_chain": "海外云厂CapEx上修 -> 高速光模块与PCB排产饱满 -> 业绩兑现",
+      "important_flag": 0,
+      "pinned_flag": 0,
+      "pin_label": "",
+      "source_created_at": "2026-12-11 13:20:00",
+      "source_updated_at": "2026-12-11 14:40:00"
+    }
+  ],
+  "qdii": {
+    "summary": [
+      {
+        "key": "nazhi100",
+        "label": "纳斯达克100",
+        "total": 25,
+        "buyable": 25,
+        "unlimited": 0,
+        "totalLimit": "10690.00"
+      },
+      {
+        "key": "biaopu500",
+        "label": "标普500",
+        "total": 18,
+        "buyable": 17,
+        "unlimited": 1,
+        "totalLimit": "14800.00"
+      },
+      {
+        "key": "remen",
+        "label": "热门 QDII",
+        "total": 32,
+        "buyable": 30,
+        "unlimited": 2,
+        "totalLimit": "28500.00"
+      }
+    ],
+    "tightestQuota": [
+      {
+        "category": "nazhi100",
+        "categoryLabel": "纳斯达克100",
+        "thscode": "539001.OF",
+        "fundName": "建信纳斯达克100指数(QDII)A人民币",
+        "quotaLabel": "10.00元/日",
+        "quotaNumeric": 10,
+        "isUnlimited": false,
+        "yearReturnPct": "24.68%",
+        "shareClasses": [
+          "A",
+          "C",
+          "I"
+        ]
+      },
+      {
+        "category": "nazhi100",
+        "categoryLabel": "纳斯达克100",
+        "thscode": "161130.OF",
+        "fundName": "易方达纳斯达克100LOF(QDII)A",
+        "quotaLabel": "50.00元/日",
+        "quotaNumeric": 50,
+        "isUnlimited": false,
+        "yearReturnPct": "25.12%",
+        "shareClasses": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "category": "nazhi100",
+        "categoryLabel": "纳斯达克100",
+        "thscode": "270042.OF",
+        "fundName": "广发纳斯达克100ETF联接(QDII)A",
+        "quotaLabel": "100.00元/日",
+        "quotaNumeric": 100,
+        "isUnlimited": false,
+        "yearReturnPct": "24.91%",
+        "shareClasses": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "category": "biaopu500",
+        "categoryLabel": "标普500",
+        "thscode": "161125.OF",
+        "fundName": "易方达标普500指数(QDII-LOF)A",
+        "quotaLabel": "100.00元/日",
+        "quotaNumeric": 100,
+        "isUnlimited": false,
+        "yearReturnPct": "21.45%",
+        "shareClasses": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "category": "remen",
+        "categoryLabel": "热门 QDII",
+        "thscode": "164701.OF",
+        "fundName": "汇添富黄金及贵金属(QDII-LOF-FOF)A",
+        "quotaLabel": "200.00元/日",
+        "quotaNumeric": 200,
+        "isUnlimited": false,
+        "yearReturnPct": "28.34%",
+        "shareClasses": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "category": "biaopu500",
+        "categoryLabel": "标普500",
+        "thscode": "050025.OF",
+        "fundName": "博时标普500ETF联接A",
+        "quotaLabel": "500.00元/日",
+        "quotaNumeric": 500,
+        "isUnlimited": false,
+        "yearReturnPct": "21.08%",
+        "shareClasses": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "category": "remen",
+        "categoryLabel": "热门 QDII",
+        "thscode": "000614.OF",
+        "fundName": "华安德国(DAX)联接(QDII)A",
+        "quotaLabel": "无限额",
+        "quotaNumeric": null,
+        "isUnlimited": true,
+        "yearReturnPct": "19.82%",
+        "shareClasses": [
+          "A",
+          "C"
+        ]
+      }
+    ]
+  }
+}
